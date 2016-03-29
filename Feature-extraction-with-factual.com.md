@@ -1,3 +1,4 @@
+###This probably falls under the EXTERNAL DATA category and we won't be able to use it. But maybe a future effort...###
 www.factual.com has an API for reverse geocoding that also returns nearby places, categories, and distance.
 This might be an interesting feature to add. In this example, vandalism occurred ~15 meters from a liquor store.
 
