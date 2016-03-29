@@ -5,7 +5,7 @@ The OAuth API has a limit of 10,000 requests per day. between the three of us, w
 
 | Dates | Category | Descript | Day Of Week | Pd District | Resolution | Address | X | Y | 
 |-------|----------|----------|-------------|-------------|------------|---------|---|---|
-| 5/13/15 | 10:30:00 PM | VANDALISM | MALICIOUS MISCHIEF, VANDALISM OF VEHICLES | Wednesday | TENDERLOIN | NONE,TURK ST / JONES ST | -122.412414 | 37.783004 |
+| 5/13/15 10:30:00 PM | VANDALISM | MALICIOUS MISCHIEF, VANDALISM OF VEHICLES | Wednesday | TENDERLOIN | NONE | TURK ST / JONES ST | -122.412414 | 37.783004 |
 
 http://api.v3.factual.com/t/places-us?geo={$circle:{$center:37.783004,-122.412414],$meters:20}}&KEY=pPXqorR7yo8QVFPdrJ05ePvwAZCR5sa7y1ZUxUlU
 ```
