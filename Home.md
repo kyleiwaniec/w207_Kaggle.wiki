@@ -12,7 +12,6 @@ GMM - Kyle
 
 1. Find a way to map each data point on a map image to extract region - Jackson
 
----------
 2. Geopy - Amit
 
 ---------
