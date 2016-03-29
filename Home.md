@@ -15,7 +15,7 @@ GMM - Kyle
 2. Geopy - Amit
 
 ---------
-Points 1 and 2 may both fall under the __EXTERNAL DATA__ restriction. So this may be am effort in vain.
+Points 1 and 2 may both fall under the __EXTERNAL DATA__ restriction. So this may be an effort in vain.
 
 
 
